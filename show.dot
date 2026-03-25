@@ -1,0 +1,33 @@
+digraph "cpu" {
+label="cpu";
+rankdir="LR";
+remincross=true;
+n1 [ shape=octagon, label="CLK", color="black", fontcolor="black"];
+n2 [ shape=diamond, label="DESTINATION", color="black", fontcolor="black"];
+n3 [ shape=octagon, label="INSTRUCTION", color="black", fontcolor="black"];
+n4 [ shape=diamond, label="OPCODE", color="black", fontcolor="black"];
+n5 [ shape=octagon, label="PC", color="black", fontcolor="black"];
+n6 [ shape=octagon, label="RESET", color="black", fontcolor="black"];
+n7 [ shape=diamond, label="SOURCE1", color="black", fontcolor="black"];
+n8 [ shape=diamond, label="SOURCE2", color="black", fontcolor="black"];
+n9 [ shape=diamond, label="immediateVal", color="black", fontcolor="black"];
+x0 [ shape=record, style=rounded, label="<s0> 18:16 - 2:0 ", color="black", fontcolor="black" ];
+x1 [ shape=record, style=rounded, label="<s0> 31:24 - 7:0 ", color="black", fontcolor="black" ];
+v2 [ label="32'11111111111111111111111111111100" ];
+x3 [shape=point, ];
+x4 [ shape=record, style=rounded, label="<s0> 10:8 - 2:0 ", color="black", fontcolor="black" ];
+x5 [ shape=record, style=rounded, label="<s0> 2:0 - 2:0 ", color="black", fontcolor="black" ];
+x6 [ shape=record, style=rounded, label="<s0> 7:0 - 7:0 ", color="black", fontcolor="black" ];
+x0:e -> n2:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+n3:e -> x0:s0:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+n3:e -> x1:s0:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+n3:e -> x4:s0:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+n3:e -> x5:s0:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+n3:e -> x6:s0:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+x1:e -> n4:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+x3:e -> n5:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+x4:e -> n7:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+x5:e -> n8:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+x6:e -> n9:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+v2:e -> x3:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+}
